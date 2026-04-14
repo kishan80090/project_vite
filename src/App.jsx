@@ -1,10 +1,10 @@
 
 import './App.css'
-
+import Demo from './components/Demo'
 function App() {
   return(
     <div>
-      <h1>hellow</h1>
+      <Demo></Demo>
     </div>
   )
 }
