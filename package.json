@@ -3,12 +3,13 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://kishan80090.github.io/Demo",
+  "homepage": "https://kishan80090.github.io/project_vite",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "predeploy":"npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {

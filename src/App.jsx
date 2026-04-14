@@ -1,6 +1,6 @@
 
-import './App.css'
-import Demo from './components/Demo'
+import './App.css';
+import Demo from './components/Demo';
 function App() {
   return(
     <div>
@@ -9,4 +9,4 @@ function App() {
   )
 }
 
-export default App
+export default App;
